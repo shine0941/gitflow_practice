@@ -1,2 +1,1 @@
-# gitflow_practice
-repository for practicing git-flow steps
+# my gitflow practice projext
